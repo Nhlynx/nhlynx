@@ -7,7 +7,7 @@ I'm a student at STIKOM El Rahma. I love exploring technology and hope to play a
 | Web Design  | Focus on creating attractive web designs.  |
 | UI/UX  | Focus on creating interactive UI/UX designs.  |
 
-🛠️ **My Tech Stack**
+🛠️ **My Tech Stack** <br>
 I am proficient in the following programming languages: <br> <br>
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -24,6 +24,10 @@ I am proficient in the following programming languages: <br> <br>
 
 </div>
 
+🌐 **Account Link** 
+| Platform  | Link |
+| ------------- | ------------- |
+| LinkedIn  | https://www.linkedin.com/in/muhammad-dzaki-aufa-nahyan-2b38b1324?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app  |
 <!--
 **Nhlynx/nhlynx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
