@@ -6,6 +6,24 @@ I'm a student at STIKOM El Rahma. I love exploring technology and hope to play a
 | ------------- | ------------- |
 | Web Design  | Focus on creating attractive web designs.  |
 | UI/UX  | Focus on creating interactive UI/UX designs.  |
+
+🛠️ **My Tech Stack**
+I am proficient in the following programming languages: <br> <br>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+<div align="center">
+
+## 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nhlynx&show_icons=true&theme=tokyonight)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=nhlynx&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nhlynx&layout=compact&theme=tokyonight)
+
+</div>
+
 <!--
 **Nhlynx/nhlynx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
