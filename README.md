@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="NEEDY.GIRL.OVERDOSE.full.4679246.png" alt="Banner Profil" width="100%">
+</p>
 ## Hi there 👋 My Name is Muhammad Dzaki Aufa Nahyan
 I'm a student at STIKOM El Rahma. I love exploring technology and hope to play an important role in technological advancement in the future.
 
